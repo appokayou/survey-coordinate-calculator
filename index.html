@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>測量 座標計算</title>
+    <meta
+      name="description"
+      content="測量・建設現場向けの座標登録、SIMA読み込み、逆トラバース計算アプリのサポートサイトです。"
+    />
+    <link rel="icon" href="./public/favicon.svg" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="tag">測量・建設現場向け座標計算アプリ</p>
+            <h1>測量 座標計算</h1>
+            <p class="lead">
+              座標登録、SIMAデータ読み込み、逆トラバース計算を現場で素早く行うためのiPhone/iPadアプリです。
+            </p>
+            <p class="sub">
+              Survey coordinate calculation app for construction and civil engineering field work.
+            </p>
+            <div class="actions">
+              <a class="primary" href="#support">サポートを見る</a>
+              <a class="secondary" href="#version">最新版の改善点</a>
+            </div>
+          </div>
+
+          <div class="phone" aria-label="座標リストの画面イメージ">
+            <div class="screen">
+              <div class="screen-head">
+                <strong>座標リスト</strong>
+                <span>SIMA</span>
+              </div>
+              <div class="point">
+                <strong>TP1</strong>
+                <p><span>X: 17550.8550</span><span>Y: 12957.7131</span></p>
+              </div>
+              <div class="point">
+                <strong>NO2</strong>
+                <p><span>X: -46103.9816</span><span>Y: 17546.8375</span></p>
+              </div>
+              <div class="point">
+                <strong>M2</strong>
+                <p><span>X: -8089.8800</span><span>Y: 17619.2295</span></p>
+              </div>
+              <div class="calc-button">計算する</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features">
+        <article>
+          <h2>座標の登録</h2>
+          <p>測点名、X座標、Y座標を登録し、現場で必要な座標をすぐ呼び出せます。</p>
+        </article>
+        <article>
+          <h2>SIMA読み込み</h2>
+          <p>測量座標データを読み込み、計算や確認に使えるようにします。</p>
+        </article>
+        <article>
+          <h2>逆トラバース計算</h2>
+          <p>現場での座標計算を簡単に行い、電卓での手計算を減らします。</p>
+        </article>
+        <article>
+          <h2>現場作業向け</h2>
+          <p>建設・土木・測量の現場で、必要な数値確認を素早く行うためのアプリです。</p>
+        </article>
+      </section>
+
+      <section class="version" id="version">
+        <div>
+          <p class="tag">Version 1.8</p>
+          <h2>最新版の改善点</h2>
+        </div>
+        <ul>
+          <li>SIMAデータ読み込みの安定性を改善</li>
+          <li>Excel等で作成されたSIMAファイルへの対応を強化</li>
+          <li>取り込んだ座標を登録済みリストへ反映しやすく改善</li>
+          <li>iPhone miniなど小さい画面での操作性を調整</li>
+          <li>マイナス値の入力判定を改善</li>
+        </ul>
+      </section>
+
+      <section class="support" id="support">
+        <div>
+          <p class="tag">Support</p>
+          <h2>サポート</h2>
+          <p>
+            アプリの不具合、SIMAデータの読み込み、操作方法についてのお問い合わせは、App Storeのレビューまたは開発者連絡先からお知らせください。
+          </p>
+        </div>
+        <div class="note">
+          <h3>確認している改善内容</h3>
+          <p>
+            SIMA形式には作成ソフトやExcel出力により差があります。最新版では、読み込み時にアプリが終了しにくいように処理を見直し、読み込めない場合も分かりやすく扱えるよう改善しています。
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
+
